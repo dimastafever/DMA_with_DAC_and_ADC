@@ -1,0 +1,143 @@
+$date
+        2025-Aug-20 16:44:47
+$end
+$version
+        Vivado v2023.2.2 (64-bit)
+$end
+$timescale
+        1ps
+$end
+$scope module dut $end
+$var reg 1 " design_1_i/axi_dma_0_M_AXIS_MM2S_TREADY $end
+$var reg 32 # design_1_i/axi_dma_0_M_AXIS_MM2S_TDATA [31:0] $end
+$var reg 1 C design_1_i/<const1>_1 $end
+$var reg 1 D design_1_i/<const1>_2 $end
+$var reg 1 E design_1_i/<const1>_3 $end
+$var reg 1 F design_1_i/<const1> $end
+$var reg 1 G design_1_i/axi_dma_0_M_AXIS_MM2S_TVALID $end
+$var reg 1 H design_1_i/axi_dma_0_M_AXIS_MM2S_TLAST $end
+$var reg 1 I design_1_i/<const0>_1 $end
+$var reg 4 J design_1_i/axi_dma_0_M_AXIS_MM2S_TKEEP [3:0] $end
+$var reg 1 N design_1_i/<const0>_2 $end
+$var reg 1 O design_1_i/<const0> $end
+$var reg 1 P _TRIGGER $end
+$var reg 1 Q _WINDOW $end
+$var reg 1 R _GAP $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+0"
+b1111111111111111111110000 #
+1C
+1D
+1E
+1F
+1G
+0H
+0I
+b1111 J
+0N
+0O
+0P
+1Q
+0R
+$end
+#113
+1"
+#114
+0"
+#279
+1"
+#280
+0"
+#445
+1"
+#446
+0"
+#611
+1"
+#612
+0"
+#777
+1"
+#778
+0"
+#943
+1"
+#944
+0"
+#1109
+1"
+#1110
+0"
+#1275
+1"
+#1276
+0"
+#1441
+1"
+#1442
+0"
+#1607
+1"
+#1608
+0"
+#1773
+1"
+#1774
+0"
+#1939
+1"
+#1940
+0"
+#2048
+1P
+#2105
+1"
+#2106
+0"
+#2271
+1"
+#2272
+0"
+#2437
+1"
+#2438
+0"
+#2603
+1"
+#2604
+0"
+#2769
+1"
+#2770
+0"
+#2935
+1"
+#2936
+0"
+#3101
+1"
+#3102
+0"
+#3267
+1"
+#3268
+0"
+#3433
+1"
+#3434
+0"
+#3599
+1"
+#3600
+0"
+#3765
+1"
+#3766
+0"
+#3931
+1"
+#3932
+0"

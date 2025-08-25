@@ -1,0 +1,31 @@
+$date
+        2025-Aug-22 14:37:53
+$end
+$version
+        Vivado v2023.2.2 (64-bit)
+$end
+$timescale
+        1ps
+$end
+$scope module dut $end
+$var reg 32 " design_1_i/dac_0/inst/dac/spi_dac/fifo_data_out [31:0] $end
+$var reg 1 B design_1_i/dac_0/inst/dac/spi_dac/sck $end
+$var reg 1 C design_1_i/dac_0/inst/dac/spi_dac/transmission_active $end
+$var reg 1 D design_1_i/dac_0/inst/dac/spi_dac/start_transmission $end
+$var reg 1 E _TRIGGER $end
+$var reg 1 F _WINDOW $end
+$var reg 1 G _GAP $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+b0 "
+0B
+0C
+0D
+0E
+1F
+0G
+$end
+#512
+1E

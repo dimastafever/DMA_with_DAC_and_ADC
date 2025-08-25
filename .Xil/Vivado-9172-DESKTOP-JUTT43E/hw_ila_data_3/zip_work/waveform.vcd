@@ -1,0 +1,84 @@
+$date
+        2025-Aug-25 09:59:52
+$end
+$version
+        Vivado v2023.2.2 (64-bit)
+$end
+$timescale
+        1ps
+$end
+$scope module dut $end
+$var reg 32 " design_1_i/dac_0_ila_dat [31:0] $end
+$var reg 1 B design_1_i/dac_0_ila_tready $end
+$var reg 1 C design_1_i/dac_0_ila_tvalid $end
+$var reg 1 D design_1_i/rst_ps7_0_100M_peripheral_aresetn $end
+$var reg 1 E _TRIGGER $end
+$var reg 1 F _WINDOW $end
+$var reg 1 G _GAP $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+b1111111110000000000000000 "
+0B
+1C
+1D
+0E
+1F
+0G
+$end
+#51
+1B
+#52
+0B
+#217
+1B
+#218
+0B
+#383
+1B
+#384
+0B
+#549
+1B
+#550
+0B
+#715
+1B
+#716
+0B
+#881
+1B
+#882
+b1111111111111111111110000 "
+0B
+#1024
+1E
+#1047
+1B
+#1048
+0B
+#1213
+1B
+#1214
+0B
+#1379
+1B
+#1380
+0B
+#1545
+1B
+#1546
+0B
+#1711
+1B
+#1712
+0B
+#1877
+1B
+#1878
+0B
+#2043
+1B
+#2044
+0B
