@@ -38,25 +38,22 @@ int dma_init(int device_id) {
 int dma_example() {
     int status, i;
     data_t *tx_buf, *rx_buf;
-    int transfer_count = 0;
     uint32_t data_values[3] = {0x01B00000, 0x01800000, 0x01FFFFF0 };
     int data_index = 0;
-
+    int counter;
     tx_buf = (data_t *)TX_BASE_ADDR;
     rx_buf = (data_t *)RX_BASE_ADDR;
 
     xil_printf("Starting continuous DMA transfers with rotating data values\r\n");
 
     while (1) {
-        transfer_count++;
-
         for (i = 0; i < SAMPLES; i++) {
             tx_buf[i] = data_values[data_index];
             if((i % 5) == 0){
             	data_index = (data_index + 1) % 3;
             }
-        }
 
+        }
         //data_index = (data_index + 1) % 3;
 
         Xil_DCacheFlushRange((UINTPTR)tx_buf, BYTES);
@@ -68,21 +65,28 @@ int dma_example() {
             return XST_FAILURE;
         }
 
+//        while (XAxiDma_Busy(&dma, XAXIDMA_DMA_TO_DEVICE));//
         status = XAxiDma_SimpleTransfer(&dma, (UINTPTR)rx_buf, BYTES, XAXIDMA_DEVICE_TO_DMA);
         if (status != XST_SUCCESS) {
             xil_printf("DMA RX Transfer failed\r\n");
             return XST_FAILURE;
         }
-
-        while (XAxiDma_Busy(&dma, XAXIDMA_DMA_TO_DEVICE) || XAxiDma_Busy(&dma, XAXIDMA_DEVICE_TO_DMA));
-        //for (volatile int delay = 0; delay < 50; delay++);
+        while (XAxiDma_Busy(&dma, XAXIDMA_DMA_TO_DEVICE));
+ //       while( XAxiDma_Busy(&dma, XAXIDMA_DEVICE_TO_DMA));//
+        //while (XAxiDma_Busy(&dma, XAXIDMA_DMA_TO_DEVICE) || XAxiDma_Busy(&dma, XAXIDMA_DEVICE_TO_DMA));
+        for (volatile int delay = 0; delay < 500000; delay++);
+        data_index = 0;
         for (i = 0; i < SAMPLES; i++) {//SAMPLES
 			xil_printf("DATA: Data mismatch at index %d: TX=0x%08X, RX=0x%08X\r\n", i, data_values[(data_index + 2) % 3], rx_buf[i]);
-			data_index = (data_index + 1) % 3;
-
-        }
+            if((i % 5) == 0){
+            	data_index = (data_index + 1) % 3;
+            	}
+        	}
 
         for (volatile int delay = 0; delay < 50000; delay++);
+        counter++;
+        if (counter == 20)
+        	break;
     }
 
     return XST_SUCCESS;
