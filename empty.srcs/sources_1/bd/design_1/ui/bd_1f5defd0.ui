@@ -1,21 +1,21 @@
 {
    "ActiveEmotionalView":"Default View",
    "Default View_ScaleFactor":"0.840606",
-   "Default View_TopLeft":"874,381",
+   "Default View_TopLeft":"679,346",
    "ExpandedHierarchyInLayout":"",
    "guistr":"# # String gsaved with Nlview 7.5.8 2022-09-21 7111 VDI=41 GEI=38 GUI=JA:10.0
 #  -string -flagsOSRD
-preplace port DDR -pg 1 -lvl 7 -x 2170 -y 330 -defaultsOSRD
-preplace port FIXED_IO -pg 1 -lvl 7 -x 2170 -y 350 -defaultsOSRD
-preplace port port-id_JB2 -pg 1 -lvl 7 -x 2170 -y 740 -defaultsOSRD
-preplace port port-id_JB3 -pg 1 -lvl 7 -x 2170 -y 760 -defaultsOSRD
-preplace port port-id_JB1 -pg 1 -lvl 7 -x 2170 -y 718 -defaultsOSRD
-preplace port port-id_JB4 -pg 1 -lvl 7 -x 2170 -y 780 -defaultsOSRD
+preplace port DDR -pg 1 -lvl 7 -x 2200 -y 330 -defaultsOSRD
+preplace port FIXED_IO -pg 1 -lvl 7 -x 2200 -y 350 -defaultsOSRD
+preplace port port-id_JB2 -pg 1 -lvl 7 -x 2200 -y 740 -defaultsOSRD
+preplace port port-id_JB3 -pg 1 -lvl 7 -x 2200 -y 760 -defaultsOSRD
+preplace port port-id_JB1 -pg 1 -lvl 7 -x 2200 -y 718 -defaultsOSRD
+preplace port port-id_JB4 -pg 1 -lvl 7 -x 2200 -y 780 -defaultsOSRD
 preplace port port-id_JA7 -pg 1 -lvl 0 -x 0 -y 880 -defaultsOSRD
-preplace port port-id_JA2 -pg 1 -lvl 7 -x 2170 -y 880 -defaultsOSRD
+preplace port port-id_JA2 -pg 1 -lvl 7 -x 2200 -y 880 -defaultsOSRD
 preplace port port-id_JA1 -pg 1 -lvl 0 -x 0 -y 860 -defaultsOSRD
-preplace port port-id_JA3 -pg 1 -lvl 7 -x 2170 -y 900 -defaultsOSRD
-preplace port port-id_JA4 -pg 1 -lvl 7 -x 2170 -y 920 -defaultsOSRD
+preplace port port-id_JA3 -pg 1 -lvl 7 -x 2200 -y 900 -defaultsOSRD
+preplace port port-id_JA4 -pg 1 -lvl 7 -x 2200 -y 920 -defaultsOSRD
 preplace inst processing_system7_0 -pg 1 -lvl 5 -x 1670 -y 370 -defaultsOSRD
 preplace inst rst_ps7_0_100M -pg 1 -lvl 1 -x 200 -y 610 -defaultsOSRD
 preplace inst axi_dma_0 -pg 1 -lvl 3 -x 880 -y 370 -defaultsOSRD
@@ -26,38 +26,38 @@ preplace inst dac_0 -pg 1 -lvl 5 -x 1670 -y 730 -defaultsOSRD -resize 222 124
 preplace inst adc_0 -pg 1 -lvl 5 -x 1670 -y 890 -defaultsOSRD
 preplace inst xlconcat_0 -pg 1 -lvl 4 -x 1260 -y 600 -defaultsOSRD
 preplace inst ila_axi_i -pg 1 -lvl 5 -x 1670 -y 590 -defaultsOSRD
-preplace inst ila_axi_fifo -pg 1 -lvl 6 -x 2050 -y 628 -defaultsOSRD
+preplace inst ila_axi_fifo -pg 1 -lvl 6 -x 2070 -y 628 -defaultsOSRD
 preplace inst ila_axi_o -pg 1 -lvl 3 -x 880 -y 160 -defaultsOSRD
 preplace netloc JA1_0_1 1 0 5 NJ 860 NJ 860 NJ 860 NJ 860 NJ
 preplace netloc JA7_0_1 1 0 5 NJ 880 NJ 880 NJ 880 NJ 880 NJ
 preplace netloc adc_0_JA2 1 5 2 NJ 880 NJ
 preplace netloc adc_0_JA3 1 5 2 NJ 900 NJ
 preplace netloc adc_0_JA4 1 5 2 NJ 920 NJ
-preplace netloc axi_dma_0_mm2s_introut 1 3 1 1060 410n
-preplace netloc axi_dma_0_s2mm_introut 1 3 1 1050 430n
-preplace netloc dac_0_JB1 1 5 2 NJ 730 2140J
-preplace netloc dac_0_JB2 1 5 2 1940J 740 NJ
-preplace netloc dac_0_JB3 1 5 2 1930J 760 NJ
-preplace netloc dac_0_JB4 1 5 2 1960J 750 2140J
-preplace netloc dac_0_ila_dat 1 5 1 1920 608n
-preplace netloc dac_0_ila_tready 1 5 1 1930 628n
-preplace netloc dac_0_ila_tvalid 1 5 1 1940 648n
-preplace netloc processing_system7_0_FCLK_CLK0 1 0 6 20 480 370 480 690 230 1110 490 1440 510 1950
+preplace netloc axi_dma_0_mm2s_introut 1 3 3 1080 730 1420 980 1960
+preplace netloc axi_dma_0_s2mm_introut 1 3 3 1070 740 1410 990 1980
+preplace netloc dac_0_JB1 1 5 2 1950J 750 2160J
+preplace netloc dac_0_JB2 1 5 2 1940J 760 2170J
+preplace netloc dac_0_JB3 1 5 2 1930J 770 2180J
+preplace netloc dac_0_JB4 1 5 2 1920J 780 NJ
+preplace netloc dac_0_ila_dat 1 5 1 1920 588n
+preplace netloc dac_0_ila_tready 1 5 1 1930 608n
+preplace netloc dac_0_ila_tvalid 1 5 1 1950 628n
+preplace netloc processing_system7_0_FCLK_CLK0 1 0 6 20 480 370 480 690 230 1110 490 1440 510 1980
 preplace netloc processing_system7_0_FCLK_RESET0_N 1 0 6 30 500 NJ 500 NJ 500 NJ 500 NJ 500 1900
-preplace netloc rst_ps7_0_100M_peripheral_aresetn 1 1 5 380 490 710 490 1100 670 1410 980 1950
-preplace netloc xlconcat_0_dout 1 4 1 1430 440n
+preplace netloc rst_ps7_0_100M_peripheral_aresetn 1 1 5 380 490 710 490 1100 750 1430 1000 1970
+preplace netloc xlconcat_0_dout 1 4 1 1420 440n
 preplace netloc S00_AXI_1 1 3 1 1050 60n
 preplace netloc adc_0_M01_AXIS 1 2 4 710 240 NJ 240 NJ 240 1910
-preplace netloc axi_dma_0_M_AXIS_MM2S 1 3 2 1070 510 1420
+preplace netloc axi_dma_0_M_AXIS_MM2S 1 3 2 1090 510 1410
 preplace netloc axi_dma_0_M_AXI_MM2S 1 3 1 N 310
 preplace netloc axi_mem_intercon_1_M00_AXI 1 4 1 1440 120n
-preplace netloc axi_mem_intercon_M00_AXI 1 4 1 1430 340n
+preplace netloc axi_mem_intercon_M00_AXI 1 4 1 1420 340n
 preplace netloc processing_system7_0_DDR 1 5 2 NJ 330 NJ
 preplace netloc processing_system7_0_FIXED_IO 1 5 2 NJ 350 NJ
-preplace netloc processing_system7_0_M_AXI_GP0 1 1 5 380 240 700J 250 NJ 250 1430J 230 1950
+preplace netloc processing_system7_0_M_AXI_GP0 1 1 5 380 240 700J 250 NJ 250 1420J 230 1980
 preplace netloc ps7_0_axi_periph_M00_AXI 1 2 1 680 320n
-levelinfo -pg 1 0 200 530 880 1260 1670 2050 2170
-pagesize -pg 1 -db -bbox -sgen -80 0 2290 1080
+levelinfo -pg 1 0 200 530 880 1260 1670 2070 2200
+pagesize -pg 1 -db -bbox -sgen -80 0 2320 1080
 "
 }
 {

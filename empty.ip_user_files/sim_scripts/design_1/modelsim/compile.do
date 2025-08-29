@@ -155,6 +155,7 @@ vlog -work xil_defaultlib  -incr -mfcu  "+incdir+../../../../empty.gen/sources_1
 "../../../bd/design_1/ip/design_1_ila_0_0/sim/design_1_ila_0_0.v" \
 "../../../bd/design_1/ip/design_1_ila_0_1/sim/design_1_ila_0_1.v" \
 "../../../bd/design_1/ip/design_1_ila_0_2/sim/design_1_ila_0_2.v" \
+"../../../bd/design_1/sim/design_1.v" \
 
 vlog -work generic_baseblocks_v2_1_1  -incr -mfcu  "+incdir+../../../../empty.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../empty.gen/sources_1/bd/design_1/ipshared/570d/hdl" "+incdir+../../../../empty.gen/sources_1/bd/design_1/ip/design_1_dac_0_4/src/ila_0/hdl/verilog" "+incdir+../../../../empty.gen/sources_1/bd/design_1/ip/design_1_adc_0_3/src/ila_adc_rst/hdl/verilog" "+incdir+../../../../empty.gen/sources_1/bd/design_1/ipshared/e2ba/hdl/verilog" "+incdir+../../../../empty.gen/sources_1/bd/design_1/ipshared/a29c/hdl/verilog" "+incdir+../../../../empty.gen/sources_1/bd/design_1/ipshared/ae90/hdl/verilog" "+incdir+../../../../empty.gen/sources_1/bd/design_1/ipshared/0e59/hdl/verilog" "+incdir+C:/Xilinx/Vivado/2023.2/data/xilinx_vip/include" \
 "../../../../empty.gen/sources_1/bd/design_1/ipshared/10ab/hdl/generic_baseblocks_v2_1_vl_rfs.v" \
@@ -184,7 +185,6 @@ vlog -work axi_dwidth_converter_v2_1_30  -incr -mfcu  "+incdir+../../../../empty
 
 vlog -work xil_defaultlib  -incr -mfcu  "+incdir+../../../../empty.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../empty.gen/sources_1/bd/design_1/ipshared/570d/hdl" "+incdir+../../../../empty.gen/sources_1/bd/design_1/ip/design_1_dac_0_4/src/ila_0/hdl/verilog" "+incdir+../../../../empty.gen/sources_1/bd/design_1/ip/design_1_adc_0_3/src/ila_adc_rst/hdl/verilog" "+incdir+../../../../empty.gen/sources_1/bd/design_1/ipshared/e2ba/hdl/verilog" "+incdir+../../../../empty.gen/sources_1/bd/design_1/ipshared/a29c/hdl/verilog" "+incdir+../../../../empty.gen/sources_1/bd/design_1/ipshared/ae90/hdl/verilog" "+incdir+../../../../empty.gen/sources_1/bd/design_1/ipshared/0e59/hdl/verilog" "+incdir+C:/Xilinx/Vivado/2023.2/data/xilinx_vip/include" \
 "../../../bd/design_1/ip/design_1_auto_us_0/sim/design_1_auto_us_0.v" \
-"../../../bd/design_1/sim/design_1.v" \
 
 vlog -work xil_defaultlib \
 "glbl.v"

@@ -38,7 +38,7 @@ int dma_init(int device_id) {
 int dma_example() {
     int status, i;
     data_t *tx_buf, *rx_buf;
-    uint32_t data_values[3] = {0x01B00000, 0x01800000, 0x01FFFFF0 };
+    uint32_t data_values[3] = {0x01FFFFF0, 0x01FFFFF0, 0x01FFFFF0 };//{0x01B00000, 0x01800000, 0x01FFFFF0 };
     int data_index = 0;
     int counter;
     tx_buf = (data_t *)TX_BASE_ADDR;
@@ -77,8 +77,9 @@ int dma_example() {
         for (volatile int delay = 0; delay < 500000; delay++);
         data_index = 0;
         for (i = 0; i < SAMPLES; i++) {//SAMPLES
-			xil_printf("DATA: Data mismatch at index %d: TX=0x%08X, RX=0x%08X\r\n", i, data_values[(data_index + 2) % 3], rx_buf[i]);
-            if((i % 5) == 0){
+			//xil_printf("DATA: Data mismatch at index %d: TX=0x%08X, RX=0x%08X\r\n", i, data_values[(data_index + 2) % 3], rx_buf[i]);
+        	xil_printf("0x%08X\r\n", rx_buf[i]);
+        	if((i % 5) == 0){
             	data_index = (data_index + 1) % 3;
             	}
         	}
