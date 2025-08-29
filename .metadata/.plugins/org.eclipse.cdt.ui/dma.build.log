@@ -1,4 +1,4 @@
-14:01:49 **** Incremental Build of configuration Debug for project dma ****
+12:41:32 **** Incremental Build of configuration Debug for project dma ****
 make all 
 make --no-print-directory pre-build
 a9-linaro-pre-build-step
@@ -6,5 +6,5 @@ a9-linaro-pre-build-step
 make --no-print-directory main-build
 make[1]: Nothing to be done for 'main-build'.
 
-14:01:49 Build Finished (took 238ms)
+12:41:32 Build Finished (took 312ms)
 

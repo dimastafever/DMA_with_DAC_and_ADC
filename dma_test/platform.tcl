@@ -73,3 +73,6 @@ platform generate -domains
 platform active {dma_test}
 platform config -updatehw {C:/Vivado_Projects/DMA/dma.xsa}
 platform generate -domains 
+platform active {dma_test}
+platform config -updatehw {C:/Vivado_Projects/DMA/dma.xsa}
+platform generate -domains 

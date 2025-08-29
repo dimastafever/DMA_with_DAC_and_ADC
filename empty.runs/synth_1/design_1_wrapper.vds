@@ -3,8 +3,8 @@
 # SW Build 4126759 on Thu Feb  8 23:53:51 MST 2024
 # IP Build 4126054 on Fri Feb  9 11:39:09 MST 2024
 # SharedData Build 4115275 on Tue Jan 30 00:40:57 MST 2024
-# Start of session at: Mon Aug 25 12:39:13 2025
-# Process ID: 10380
+# Start of session at: Tue Aug 26 11:14:45 2025
+# Process ID: 6864
 # Current directory: C:/Vivado_Projects/DMA/empty.runs/synth_1
 # Command line: vivado.exe -log design_1_wrapper.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_wrapper.tcl
 # Log file: C:/Vivado_Projects/DMA/empty.runs/synth_1/design_1_wrapper.vds
@@ -13,7 +13,7 @@
 #-----------------------------------------------------------
 Sourcing tcl script 'C:/Xilinx/Vivado/2023.2/scripts/Vivado_init.tcl'
 0 Beta devices matching pattern found, 0 enabled.
-enable_beta_device: Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 431.152 ; gain = 162.668
+enable_beta_device: Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 430.559 ; gain = 161.504
 source design_1_wrapper.tcl -notrace
 WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {17-179}  -suppress '. The existing rule will be replaced.
 INFO: [IP_Flow 19-234] Refreshing IP repositories
@@ -22,7 +22,7 @@ INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Vivado_Projects/ip_repo/da
 INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Vivado_Projects/DMA'.
 WARNING: [IP_Flow 19-3656] If you move the project, the path for repository 'c:/Vivado_Projects/DMA' may become invalid. A better location for the repository would be in a path adjacent to the project. (Current project location is 'c:/Vivado_Projects/DMA/empty.runs/synth_1'.)
 INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2023.2/data/ip'.
-add_files: Time (s): cpu = 00:00:05 ; elapsed = 00:00:07 . Memory (MB): peak = 530.395 ; gain = 70.375
+add_files: Time (s): cpu = 00:00:05 ; elapsed = 00:00:07 . Memory (MB): peak = 530.051 ; gain = 69.605
 Command: read_checkpoint -auto_incremental -incremental C:/Vivado_Projects/DMA/empty.srcs/utils_1/imports/synth_1/temp_wrapper.dcp
 INFO: [Vivado 12-5825] Read reference checkpoint from C:/Vivado_Projects/DMA/empty.srcs/utils_1/imports/synth_1/temp_wrapper.dcp for incremental synthesis
 INFO: [Vivado 12-7989] Please ensure there are no constraint changes
@@ -36,86 +36,86 @@ INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental
 INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
 INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
 WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {17-179}  -suppress '. The existing rule will be replaced.
-INFO: [Synth 8-7075] Helper process launched with PID 3636
+INFO: [Synth 8-7075] Helper process launched with PID 7024
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 1395.438 ; gain = 443.059
+Starting RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 1396.336 ; gain = 442.582
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-6157] synthesizing module 'design_1_wrapper' [C:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v:13]
 INFO: [Synth 8-6157] synthesizing module 'design_1' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:13]
-INFO: [Synth 8-6157] synthesizing module 'design_1_adc_0_3' [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-10380-DESKTOP-JUTT43E/realtime/design_1_adc_0_3_stub.v:6]
-INFO: [Synth 8-6155] done synthesizing module 'design_1_adc_0_3' (0#1) [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-10380-DESKTOP-JUTT43E/realtime/design_1_adc_0_3_stub.v:6]
-INFO: [Synth 8-6157] synthesizing module 'design_1_axi_dma_0_1' [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-10380-DESKTOP-JUTT43E/realtime/design_1_axi_dma_0_1_stub.v:6]
-INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_dma_0_1' (0#1) [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-10380-DESKTOP-JUTT43E/realtime/design_1_axi_dma_0_1_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'design_1_adc_0_3' [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-6864-DESKTOP-JUTT43E/realtime/design_1_adc_0_3_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_adc_0_3' (0#1) [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-6864-DESKTOP-JUTT43E/realtime/design_1_adc_0_3_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'design_1_axi_dma_0_1' [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-6864-DESKTOP-JUTT43E/realtime/design_1_axi_dma_0_1_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_dma_0_1' (0#1) [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-6864-DESKTOP-JUTT43E/realtime/design_1_axi_dma_0_1_stub.v:6]
 WARNING: [Synth 8-7071] port 'mm2s_prmry_reset_out_n' of module 'design_1_axi_dma_0_1' is unconnected for instance 'axi_dma_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:264]
 WARNING: [Synth 8-7071] port 's2mm_prmry_reset_out_n' of module 'design_1_axi_dma_0_1' is unconnected for instance 'axi_dma_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:264]
 WARNING: [Synth 8-7071] port 'axi_dma_tstvec' of module 'design_1_axi_dma_0_1' is unconnected for instance 'axi_dma_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:264]
 WARNING: [Synth 8-7023] instance 'axi_dma_0' of module 'design_1_axi_dma_0_1' has 64 connections declared, but only 61 given [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:264]
-INFO: [Synth 8-6157] synthesizing module 'design_1_axi_mem_intercon_7' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:852]
-INFO: [Synth 8-6157] synthesizing module 's00_couplers_imp_7HNO1D' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:1572]
-INFO: [Synth 8-6157] synthesizing module 'design_1_auto_pc_1' [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-10380-DESKTOP-JUTT43E/realtime/design_1_auto_pc_1_stub.v:6]
-INFO: [Synth 8-6155] done synthesizing module 'design_1_auto_pc_1' (0#1) [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-10380-DESKTOP-JUTT43E/realtime/design_1_auto_pc_1_stub.v:6]
-INFO: [Synth 8-6155] done synthesizing module 's00_couplers_imp_7HNO1D' (0#1) [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:1572]
-INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_mem_intercon_7' (0#1) [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:852]
-INFO: [Synth 8-6157] synthesizing module 'design_1_axi_mem_intercon_1_3' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:652]
-INFO: [Synth 8-6157] synthesizing module 's00_couplers_imp_1FI55ZU' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:1322]
-INFO: [Synth 8-6157] synthesizing module 'design_1_auto_pc_2' [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-10380-DESKTOP-JUTT43E/realtime/design_1_auto_pc_2_stub.v:6]
-INFO: [Synth 8-6155] done synthesizing module 'design_1_auto_pc_2' (0#1) [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-10380-DESKTOP-JUTT43E/realtime/design_1_auto_pc_2_stub.v:6]
-INFO: [Synth 8-6157] synthesizing module 'design_1_auto_us_0' [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-10380-DESKTOP-JUTT43E/realtime/design_1_auto_us_0_stub.v:6]
-INFO: [Synth 8-6155] done synthesizing module 'design_1_auto_us_0' (0#1) [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-10380-DESKTOP-JUTT43E/realtime/design_1_auto_us_0_stub.v:6]
-INFO: [Synth 8-6155] done synthesizing module 's00_couplers_imp_1FI55ZU' (0#1) [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:1322]
-INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_mem_intercon_1_3' (0#1) [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:652]
-INFO: [Synth 8-6157] synthesizing module 'design_1_dac_0_4' [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-10380-DESKTOP-JUTT43E/realtime/design_1_dac_0_4_stub.v:6]
-INFO: [Synth 8-6155] done synthesizing module 'design_1_dac_0_4' (0#1) [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-10380-DESKTOP-JUTT43E/realtime/design_1_dac_0_4_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'design_1_axi_mem_intercon_7' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:854]
+INFO: [Synth 8-6157] synthesizing module 's00_couplers_imp_7HNO1D' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:1574]
+INFO: [Synth 8-6157] synthesizing module 'design_1_auto_pc_1' [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-6864-DESKTOP-JUTT43E/realtime/design_1_auto_pc_1_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_auto_pc_1' (0#1) [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-6864-DESKTOP-JUTT43E/realtime/design_1_auto_pc_1_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 's00_couplers_imp_7HNO1D' (0#1) [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:1574]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_mem_intercon_7' (0#1) [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:854]
+INFO: [Synth 8-6157] synthesizing module 'design_1_axi_mem_intercon_1_3' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:654]
+INFO: [Synth 8-6157] synthesizing module 's00_couplers_imp_1FI55ZU' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:1324]
+INFO: [Synth 8-6157] synthesizing module 'design_1_auto_pc_2' [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-6864-DESKTOP-JUTT43E/realtime/design_1_auto_pc_2_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_auto_pc_2' (0#1) [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-6864-DESKTOP-JUTT43E/realtime/design_1_auto_pc_2_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'design_1_auto_us_0' [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-6864-DESKTOP-JUTT43E/realtime/design_1_auto_us_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_auto_us_0' (0#1) [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-6864-DESKTOP-JUTT43E/realtime/design_1_auto_us_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 's00_couplers_imp_1FI55ZU' (0#1) [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:1324]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_mem_intercon_1_3' (0#1) [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:654]
+INFO: [Synth 8-6157] synthesizing module 'design_1_dac_0_4' [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-6864-DESKTOP-JUTT43E/realtime/design_1_dac_0_4_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_dac_0_4' (0#1) [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-6864-DESKTOP-JUTT43E/realtime/design_1_dac_0_4_stub.v:6]
 WARNING: [Synth 8-4446] all outputs are unconnected for this instance and logic may be removed [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:417]
-INFO: [Synth 8-6157] synthesizing module 'design_1_ila_0_1' [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-10380-DESKTOP-JUTT43E/realtime/design_1_ila_0_1_stub.v:6]
-INFO: [Synth 8-6155] done synthesizing module 'design_1_ila_0_1' (0#1) [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-10380-DESKTOP-JUTT43E/realtime/design_1_ila_0_1_stub.v:6]
-WARNING: [Synth 8-4446] all outputs are unconnected for this instance and logic may be removed [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:423]
-INFO: [Synth 8-6157] synthesizing module 'design_1_ila_0_0' [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-10380-DESKTOP-JUTT43E/realtime/design_1_ila_0_0_stub.v:6]
-INFO: [Synth 8-6155] done synthesizing module 'design_1_ila_0_0' (0#1) [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-10380-DESKTOP-JUTT43E/realtime/design_1_ila_0_0_stub.v:6]
-WARNING: [Synth 8-4446] all outputs are unconnected for this instance and logic may be removed [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:434]
-INFO: [Synth 8-6157] synthesizing module 'design_1_ila_0_2' [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-10380-DESKTOP-JUTT43E/realtime/design_1_ila_0_2_stub.v:6]
-INFO: [Synth 8-6155] done synthesizing module 'design_1_ila_0_2' (0#1) [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-10380-DESKTOP-JUTT43E/realtime/design_1_ila_0_2_stub.v:6]
-INFO: [Synth 8-6157] synthesizing module 'design_1_processing_system7_0_0' [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-10380-DESKTOP-JUTT43E/realtime/design_1_processing_system7_0_0_stub.v:6]
-INFO: [Synth 8-6155] done synthesizing module 'design_1_processing_system7_0_0' (0#1) [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-10380-DESKTOP-JUTT43E/realtime/design_1_processing_system7_0_0_stub.v:6]
-WARNING: [Synth 8-7071] port 'S_AXI_HP0_AWREADY' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:445]
-WARNING: [Synth 8-7071] port 'S_AXI_HP0_BVALID' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:445]
-WARNING: [Synth 8-7071] port 'S_AXI_HP0_WREADY' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:445]
-WARNING: [Synth 8-7071] port 'S_AXI_HP0_BRESP' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:445]
-WARNING: [Synth 8-7071] port 'S_AXI_HP0_BID' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:445]
-WARNING: [Synth 8-7071] port 'S_AXI_HP0_RID' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:445]
-WARNING: [Synth 8-7071] port 'S_AXI_HP0_RCOUNT' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:445]
-WARNING: [Synth 8-7071] port 'S_AXI_HP0_WCOUNT' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:445]
-WARNING: [Synth 8-7071] port 'S_AXI_HP0_RACOUNT' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:445]
-WARNING: [Synth 8-7071] port 'S_AXI_HP0_WACOUNT' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:445]
-WARNING: [Synth 8-7071] port 'S_AXI_HP2_ARREADY' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:445]
-WARNING: [Synth 8-7071] port 'S_AXI_HP2_RLAST' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:445]
-WARNING: [Synth 8-7071] port 'S_AXI_HP2_RVALID' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:445]
-WARNING: [Synth 8-7071] port 'S_AXI_HP2_RRESP' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:445]
-WARNING: [Synth 8-7071] port 'S_AXI_HP2_BID' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:445]
-WARNING: [Synth 8-7071] port 'S_AXI_HP2_RID' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:445]
-WARNING: [Synth 8-7071] port 'S_AXI_HP2_RDATA' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:445]
-WARNING: [Synth 8-7071] port 'S_AXI_HP2_RCOUNT' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:445]
-WARNING: [Synth 8-7071] port 'S_AXI_HP2_WCOUNT' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:445]
-WARNING: [Synth 8-7071] port 'S_AXI_HP2_RACOUNT' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:445]
-WARNING: [Synth 8-7071] port 'S_AXI_HP2_WACOUNT' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:445]
-WARNING: [Synth 8-7023] instance 'processing_system7_0' of module 'design_1_processing_system7_0_0' has 153 connections declared, but only 132 given [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:445]
-INFO: [Synth 8-6157] synthesizing module 'design_1_ps7_0_axi_periph_4' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:1022]
-INFO: [Synth 8-6157] synthesizing module 's00_couplers_imp_UYSKKA' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:1735]
-INFO: [Synth 8-6157] synthesizing module 'design_1_auto_pc_0' [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-10380-DESKTOP-JUTT43E/realtime/design_1_auto_pc_0_stub.v:6]
-INFO: [Synth 8-6155] done synthesizing module 'design_1_auto_pc_0' (0#1) [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-10380-DESKTOP-JUTT43E/realtime/design_1_auto_pc_0_stub.v:6]
-WARNING: [Synth 8-7071] port 'm_axi_awprot' of module 'design_1_auto_pc_0' is unconnected for instance 'auto_pc' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:1966]
-WARNING: [Synth 8-7071] port 'm_axi_wstrb' of module 'design_1_auto_pc_0' is unconnected for instance 'auto_pc' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:1966]
-WARNING: [Synth 8-7071] port 'm_axi_arprot' of module 'design_1_auto_pc_0' is unconnected for instance 'auto_pc' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:1966]
-WARNING: [Synth 8-7023] instance 'auto_pc' of module 'design_1_auto_pc_0' has 59 connections declared, but only 56 given [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:1966]
-INFO: [Synth 8-6155] done synthesizing module 's00_couplers_imp_UYSKKA' (0#1) [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:1735]
-INFO: [Synth 8-6155] done synthesizing module 'design_1_ps7_0_axi_periph_4' (0#1) [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:1022]
-INFO: [Synth 8-6157] synthesizing module 'design_1_rst_ps7_0_100M_0' [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-10380-DESKTOP-JUTT43E/realtime/design_1_rst_ps7_0_100M_0_stub.v:6]
-INFO: [Synth 8-6155] done synthesizing module 'design_1_rst_ps7_0_100M_0' (0#1) [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-10380-DESKTOP-JUTT43E/realtime/design_1_rst_ps7_0_100M_0_stub.v:6]
-WARNING: [Synth 8-7071] port 'mb_reset' of module 'design_1_rst_ps7_0_100M_0' is unconnected for instance 'rst_ps7_0_100M' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:639]
-WARNING: [Synth 8-7071] port 'bus_struct_reset' of module 'design_1_rst_ps7_0_100M_0' is unconnected for instance 'rst_ps7_0_100M' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:639]
-WARNING: [Synth 8-7071] port 'peripheral_reset' of module 'design_1_rst_ps7_0_100M_0' is unconnected for instance 'rst_ps7_0_100M' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:639]
-WARNING: [Synth 8-7071] port 'interconnect_aresetn' of module 'design_1_rst_ps7_0_100M_0' is unconnected for instance 'rst_ps7_0_100M' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:639]
-WARNING: [Synth 8-7023] instance 'rst_ps7_0_100M' of module 'design_1_rst_ps7_0_100M_0' has 10 connections declared, but only 6 given [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:639]
+INFO: [Synth 8-6157] synthesizing module 'design_1_ila_0_1' [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-6864-DESKTOP-JUTT43E/realtime/design_1_ila_0_1_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_ila_0_1' (0#1) [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-6864-DESKTOP-JUTT43E/realtime/design_1_ila_0_1_stub.v:6]
+WARNING: [Synth 8-4446] all outputs are unconnected for this instance and logic may be removed [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:425]
+INFO: [Synth 8-6157] synthesizing module 'design_1_ila_0_0' [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-6864-DESKTOP-JUTT43E/realtime/design_1_ila_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_ila_0_0' (0#1) [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-6864-DESKTOP-JUTT43E/realtime/design_1_ila_0_0_stub.v:6]
+WARNING: [Synth 8-4446] all outputs are unconnected for this instance and logic may be removed [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:436]
+INFO: [Synth 8-6157] synthesizing module 'design_1_ila_0_2' [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-6864-DESKTOP-JUTT43E/realtime/design_1_ila_0_2_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_ila_0_2' (0#1) [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-6864-DESKTOP-JUTT43E/realtime/design_1_ila_0_2_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'design_1_processing_system7_0_0' [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-6864-DESKTOP-JUTT43E/realtime/design_1_processing_system7_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_processing_system7_0_0' (0#1) [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-6864-DESKTOP-JUTT43E/realtime/design_1_processing_system7_0_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_AWREADY' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:447]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_BVALID' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:447]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_WREADY' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:447]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_BRESP' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:447]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_BID' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:447]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_RID' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:447]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_RCOUNT' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:447]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_WCOUNT' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:447]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_RACOUNT' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:447]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_WACOUNT' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:447]
+WARNING: [Synth 8-7071] port 'S_AXI_HP2_ARREADY' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:447]
+WARNING: [Synth 8-7071] port 'S_AXI_HP2_RLAST' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:447]
+WARNING: [Synth 8-7071] port 'S_AXI_HP2_RVALID' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:447]
+WARNING: [Synth 8-7071] port 'S_AXI_HP2_RRESP' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:447]
+WARNING: [Synth 8-7071] port 'S_AXI_HP2_BID' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:447]
+WARNING: [Synth 8-7071] port 'S_AXI_HP2_RID' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:447]
+WARNING: [Synth 8-7071] port 'S_AXI_HP2_RDATA' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:447]
+WARNING: [Synth 8-7071] port 'S_AXI_HP2_RCOUNT' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:447]
+WARNING: [Synth 8-7071] port 'S_AXI_HP2_WCOUNT' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:447]
+WARNING: [Synth 8-7071] port 'S_AXI_HP2_RACOUNT' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:447]
+WARNING: [Synth 8-7071] port 'S_AXI_HP2_WACOUNT' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:447]
+WARNING: [Synth 8-7023] instance 'processing_system7_0' of module 'design_1_processing_system7_0_0' has 153 connections declared, but only 132 given [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:447]
+INFO: [Synth 8-6157] synthesizing module 'design_1_ps7_0_axi_periph_4' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:1024]
+INFO: [Synth 8-6157] synthesizing module 's00_couplers_imp_UYSKKA' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:1737]
+INFO: [Synth 8-6157] synthesizing module 'design_1_auto_pc_0' [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-6864-DESKTOP-JUTT43E/realtime/design_1_auto_pc_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_auto_pc_0' (0#1) [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-6864-DESKTOP-JUTT43E/realtime/design_1_auto_pc_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'm_axi_awprot' of module 'design_1_auto_pc_0' is unconnected for instance 'auto_pc' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:1968]
+WARNING: [Synth 8-7071] port 'm_axi_wstrb' of module 'design_1_auto_pc_0' is unconnected for instance 'auto_pc' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:1968]
+WARNING: [Synth 8-7071] port 'm_axi_arprot' of module 'design_1_auto_pc_0' is unconnected for instance 'auto_pc' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:1968]
+WARNING: [Synth 8-7023] instance 'auto_pc' of module 'design_1_auto_pc_0' has 59 connections declared, but only 56 given [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:1968]
+INFO: [Synth 8-6155] done synthesizing module 's00_couplers_imp_UYSKKA' (0#1) [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:1737]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_ps7_0_axi_periph_4' (0#1) [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:1024]
+INFO: [Synth 8-6157] synthesizing module 'design_1_rst_ps7_0_100M_0' [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-6864-DESKTOP-JUTT43E/realtime/design_1_rst_ps7_0_100M_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_rst_ps7_0_100M_0' (0#1) [C:/Vivado_Projects/DMA/empty.runs/synth_1/.Xil/Vivado-6864-DESKTOP-JUTT43E/realtime/design_1_rst_ps7_0_100M_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'mb_reset' of module 'design_1_rst_ps7_0_100M_0' is unconnected for instance 'rst_ps7_0_100M' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:641]
+WARNING: [Synth 8-7071] port 'bus_struct_reset' of module 'design_1_rst_ps7_0_100M_0' is unconnected for instance 'rst_ps7_0_100M' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:641]
+WARNING: [Synth 8-7071] port 'peripheral_reset' of module 'design_1_rst_ps7_0_100M_0' is unconnected for instance 'rst_ps7_0_100M' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:641]
+WARNING: [Synth 8-7071] port 'interconnect_aresetn' of module 'design_1_rst_ps7_0_100M_0' is unconnected for instance 'rst_ps7_0_100M' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:641]
+WARNING: [Synth 8-7023] instance 'rst_ps7_0_100M' of module 'design_1_rst_ps7_0_100M_0' has 10 connections declared, but only 6 given [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:641]
 INFO: [Synth 8-6157] synthesizing module 'design_1_xlconcat_0_0' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/ip/design_1_xlconcat_0_0/synth/design_1_xlconcat_0_0.v:53]
 INFO: [Synth 8-6157] synthesizing module 'xlconcat_v2_1_5_xlconcat' [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/ipshared/147b/hdl/xlconcat_v2_1_vl_rfs.v:59]
 INFO: [Synth 8-6155] done synthesizing module 'xlconcat_v2_1_5_xlconcat' (0#1) [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/ipshared/147b/hdl/xlconcat_v2_1_vl_rfs.v:59]
@@ -124,14 +124,15 @@ INFO: [Synth 8-6155] done synthesizing module 'design_1' (0#1) [c:/Vivado_Projec
 INFO: [Synth 8-6155] done synthesizing module 'design_1_wrapper' (0#1) [C:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v:13]
 INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'dac_0'. This will prevent further optimization [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:402]
 INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'ila_axi_fifo'. This will prevent further optimization [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:417]
-INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'rst_ps7_0_100M'. This will prevent further optimization [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:639]
-INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'ps7_0_axi_periph'. This will prevent further optimization [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:578]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'rst_ps7_0_100M'. This will prevent further optimization [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:641]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'ps7_0_axi_periph'. This will prevent further optimization [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:580]
 INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'axi_mem_intercon_1'. This will prevent further optimization [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:361]
 INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'axi_mem_intercon'. This will prevent further optimization [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:326]
 INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'axi_dma_0'. This will prevent further optimization [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:264]
 INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'adc_0'. This will prevent further optimization [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:251]
-INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'ila_axi_i'. This will prevent further optimization [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:423]
-INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'ila_axi_o'. This will prevent further optimization [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:434]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'xlconcat_0'. This will prevent further optimization [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:648]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'ila_axi_i'. This will prevent further optimization [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:425]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'ila_axi_o'. This will prevent further optimization [c:/Vivado_Projects/DMA/empty.gen/sources_1/bd/design_1/synth/design_1.v:436]
 WARNING: [Synth 8-7129] Port In2[0] in module xlconcat_v2_1_5_xlconcat is either unconnected or has no load
 WARNING: [Synth 8-7129] Port In3[0] in module xlconcat_v2_1_5_xlconcat is either unconnected or has no load
 WARNING: [Synth 8-7129] Port In4[0] in module xlconcat_v2_1_5_xlconcat is either unconnected or has no load
@@ -234,18 +235,18 @@ WARNING: [Synth 8-7129] Port In100[0] in module xlconcat_v2_1_5_xlconcat is eith
 WARNING: [Synth 8-7129] Port In101[0] in module xlconcat_v2_1_5_xlconcat is either unconnected or has no load
 INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1513.961 ; gain = 561.582
+Finished RTL Elaboration : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 1514.723 ; gain = 560.969
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1513.961 ; gain = 561.582
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 1514.723 ; gain = 560.969
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1513.961 ; gain = 561.582
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 1514.723 ; gain = 560.969
 ---------------------------------------------------------------------------------
-Netlist sorting complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.040 . Memory (MB): peak = 1513.961 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.038 . Memory (MB): peak = 1514.723 ; gain = 0.000
 INFO: [Project 1-570] Preparing netlist for logic optimization
 
 Processing XDC Constraints
@@ -293,22 +294,22 @@ Parsing XDC File [C:/Vivado_Projects/DMA/empty.runs/synth_1/dont_touch.xdc]
 Finished Parsing XDC File [C:/Vivado_Projects/DMA/empty.runs/synth_1/dont_touch.xdc]
 Completed Processing XDC Constraints
 
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1520.473 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1520.492 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
-Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 1520.473 ; gain = 0.000
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.011 . Memory (MB): peak = 1520.492 ; gain = 0.000
 INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
 INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 1520.473 ; gain = 568.094
+Finished Constraint Validation : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 1520.492 ; gain = 566.738
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
 ---------------------------------------------------------------------------------
 Loading part: xc7z020clg484-1
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 1520.473 ; gain = 568.094
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 1520.492 ; gain = 566.738
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
@@ -591,10 +592,10 @@ Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/ila_axi_i. (constraint
 Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/ila_axi_fifo. (constraint file  auto generated constraint).
 Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/ila_axi_o. (constraint file  auto generated constraint).
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 1520.473 ; gain = 568.094
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:19 ; elapsed = 00:00:20 . Memory (MB): peak = 1520.492 ; gain = 566.738
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:18 ; elapsed = 00:00:20 . Memory (MB): peak = 1520.473 ; gain = 568.094
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:19 ; elapsed = 00:00:20 . Memory (MB): peak = 1520.492 ; gain = 566.738
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start RTL Component Statistics 
@@ -617,25 +618,25 @@ Start Cross Boundary and Area Optimization
 ---------------------------------------------------------------------------------
 WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 1520.473 ; gain = 568.094
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:22 ; elapsed = 00:00:22 . Memory (MB): peak = 1520.492 ; gain = 566.738
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying XDC Timing Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:27 ; elapsed = 00:00:29 . Memory (MB): peak = 1520.473 ; gain = 568.094
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:28 ; elapsed = 00:00:28 . Memory (MB): peak = 1520.492 ; gain = 566.738
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:00:27 ; elapsed = 00:00:29 . Memory (MB): peak = 1520.473 ; gain = 568.094
+Finished Timing Optimization : Time (s): cpu = 00:00:28 ; elapsed = 00:00:29 . Memory (MB): peak = 1520.492 ; gain = 566.738
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Technology Mapping
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:00:27 ; elapsed = 00:00:29 . Memory (MB): peak = 1520.473 ; gain = 568.094
+Finished Technology Mapping : Time (s): cpu = 00:00:28 ; elapsed = 00:00:29 . Memory (MB): peak = 1520.492 ; gain = 566.738
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start IO Insertion
@@ -653,37 +654,37 @@ Start Final Netlist Cleanup
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:00:33 ; elapsed = 00:00:34 . Memory (MB): peak = 1520.473 ; gain = 568.094
+Finished IO Insertion : Time (s): cpu = 00:00:34 ; elapsed = 00:00:34 . Memory (MB): peak = 1520.492 ; gain = 566.738
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:00:33 ; elapsed = 00:00:34 . Memory (MB): peak = 1520.473 ; gain = 568.094
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:34 ; elapsed = 00:00:34 . Memory (MB): peak = 1520.492 ; gain = 566.738
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:33 ; elapsed = 00:00:34 . Memory (MB): peak = 1520.473 ; gain = 568.094
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:34 ; elapsed = 00:00:34 . Memory (MB): peak = 1520.492 ; gain = 566.738
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:00:33 ; elapsed = 00:00:34 . Memory (MB): peak = 1520.473 ; gain = 568.094
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:34 ; elapsed = 00:00:34 . Memory (MB): peak = 1520.492 ; gain = 566.738
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:33 ; elapsed = 00:00:34 . Memory (MB): peak = 1520.473 ; gain = 568.094
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:34 ; elapsed = 00:00:34 . Memory (MB): peak = 1520.492 ; gain = 566.738
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:00:33 ; elapsed = 00:00:34 . Memory (MB): peak = 1520.473 ; gain = 568.094
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:34 ; elapsed = 00:00:34 . Memory (MB): peak = 1520.492 ; gain = 566.738
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Writing Synthesis Report
@@ -723,25 +724,25 @@ Report Cell Usage:
 |14    |OBUF                          |     7|
 +------+------------------------------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:00:33 ; elapsed = 00:00:34 . Memory (MB): peak = 1520.473 ; gain = 568.094
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:34 ; elapsed = 00:00:34 . Memory (MB): peak = 1520.492 ; gain = 566.738
 ---------------------------------------------------------------------------------
 Synthesis finished with 0 errors, 0 critical warnings and 13 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:00:22 ; elapsed = 00:00:32 . Memory (MB): peak = 1520.473 ; gain = 561.582
-Synthesis Optimization Complete : Time (s): cpu = 00:00:33 ; elapsed = 00:00:34 . Memory (MB): peak = 1520.473 ; gain = 568.094
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:22 ; elapsed = 00:00:32 . Memory (MB): peak = 1520.492 ; gain = 560.969
+Synthesis Optimization Complete : Time (s): cpu = 00:00:34 ; elapsed = 00:00:35 . Memory (MB): peak = 1520.492 ; gain = 566.738
 INFO: [Project 1-571] Translating synthesized netlist
-Netlist sorting complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.038 . Memory (MB): peak = 1520.473 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.038 . Memory (MB): peak = 1531.789 ; gain = 0.000
 INFO: [Project 1-570] Preparing netlist for logic optimization
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1524.516 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1539.340 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
-Synth Design complete | Checksum: 4ee976d7
+Synth Design complete | Checksum: 352d0f88
 INFO: [Common 17-83] Releasing license: Synthesis
-79 Infos, 153 Warnings, 0 Critical Warnings and 0 Errors encountered.
+80 Infos, 153 Warnings, 0 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:00:39 ; elapsed = 00:00:41 . Memory (MB): peak = 1524.516 ; gain = 994.121
-Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1524.516 ; gain = 0.000
+synth_design: Time (s): cpu = 00:00:39 ; elapsed = 00:00:41 . Memory (MB): peak = 1539.340 ; gain = 1009.289
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1539.340 ; gain = 0.000
 INFO: [Common 17-1381] The checkpoint 'C:/Vivado_Projects/DMA/empty.runs/synth_1/design_1_wrapper.dcp' has been generated.
 INFO: [runtcl-4] Executing : report_utilization -file design_1_wrapper_utilization_synth.rpt -pb design_1_wrapper_utilization_synth.pb
-INFO: [Common 17-206] Exiting Vivado at Mon Aug 25 12:40:12 2025...
+INFO: [Common 17-206] Exiting Vivado at Tue Aug 26 11:15:47 2025...

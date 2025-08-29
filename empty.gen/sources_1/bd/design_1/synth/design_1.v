@@ -2,7 +2,7 @@
 //Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 //--------------------------------------------------------------------------------
 //Tool Version: Vivado v.2023.2.2 (win64) Build 4126759 Thu Feb  8 23:53:51 MST 2024
-//Date        : Mon Aug 25 12:35:44 2025
+//Date        : Tue Aug 26 11:09:50 2025
 //Host        : DESKTOP-JUTT43E running 64-bit major release  (build 9200)
 //Command     : generate_target design_1.bd
 //Design      : design_1
@@ -419,7 +419,9 @@ module design_1
         .probe0(dac_0_ila_dat),
         .probe1(dac_0_ila_tready),
         .probe2(dac_0_ila_tvalid),
-        .probe3(rst_ps7_0_100M_peripheral_aresetn));
+        .probe3(rst_ps7_0_100M_peripheral_aresetn),
+        .probe4(axi_dma_0_mm2s_introut),
+        .probe5(axi_dma_0_s2mm_introut));
   design_1_ila_0_0 ila_axi_i
        (.clk(processing_system7_0_FCLK_CLK0),
         .probe0(axi_dma_0_M_AXIS_MM2S_TREADY),
