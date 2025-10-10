@@ -41,6 +41,7 @@ int dma_example() {
     uint32_t data_values[3] = {0x01FFFFF0, 0x01FFFFF0, 0x01FFFFF0 };//{0x01B00000, 0x01800000, 0x01FFFFF0 };
     int data_index = 0;
     int counter;
+
     tx_buf = (data_t *)TX_BASE_ADDR;
     rx_buf = (data_t *)RX_BASE_ADDR;
 
